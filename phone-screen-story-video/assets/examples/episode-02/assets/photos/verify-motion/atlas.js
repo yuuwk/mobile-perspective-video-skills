@@ -1,0 +1,1 @@
+window.phoneVerifyAtlas = {"frameSize": 580, "columns": 5, "rows": 5, "fps": 24, "count": 169, "sheets": ["photos/verify-motion/sheet-0.jpg", "photos/verify-motion/sheet-1.jpg", "photos/verify-motion/sheet-2.jpg", "photos/verify-motion/sheet-3.jpg", "photos/verify-motion/sheet-4.jpg", "photos/verify-motion/sheet-5.jpg", "photos/verify-motion/sheet-6.jpg"]};

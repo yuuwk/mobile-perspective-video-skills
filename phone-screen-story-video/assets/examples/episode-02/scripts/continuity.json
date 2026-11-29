@@ -1,0 +1,707 @@
+{
+  "people": {
+    "self": {
+      "name": "周越",
+      "photo": "self-avatar.jpg",
+      "trait": "看起来随和，遇到麻烦先自己扛",
+      "hobby": "骑车拍晚霞，常用猫表情"
+    },
+    "mom": {
+      "name": "妈妈",
+      "photo": "mom.png",
+      "trait": "细心，叮嘱常拆成两条",
+      "hobby": "阳台养花"
+    },
+    "dad": {
+      "name": "爸爸",
+      "photo": "dad.jpg",
+      "trait": "话不多，喜欢在家人的朋友圈接话",
+      "hobby": "散步、钓鱼"
+    },
+    "he": {
+      "name": "贺明",
+      "photo": "he.jpg",
+      "trait": "说话随意，爱转新鲜事",
+      "hobby": "打球，随手拍球场"
+    },
+    "xu": {
+      "name": "许野",
+      "photo": "xu.png",
+      "trait": "话少，习惯把事问具体",
+      "hobby": "听唱片，给舍友丢歌单"
+    },
+    "yang": {
+      "name": "杨森",
+      "photo": "yang.jpg",
+      "trait": "接话快，留意宿舍杂事",
+      "hobby": "喂楼下的猫"
+    },
+    "zhe": {
+      "name": "阿哲",
+      "photo": "zhe.jpg",
+      "trait": "爱约人出门",
+      "hobby": "骑行"
+    },
+    "ning": {
+      "name": "周宁",
+      "photo": "ning.jpg",
+      "trait": "常在家庭动态下留言",
+      "hobby": "咖啡"
+    }
+  },
+  "chats": {
+    "mom": [
+      {
+        "at": -100,
+        "type": "text",
+        "historical": true,
+        "person": "mom",
+        "value": "厚外套在箱子最下面",
+        "stamp": "周三 19:26"
+      },
+      {
+        "at": -99,
+        "type": "text",
+        "historical": true,
+        "person": "self",
+        "value": "找到了，今晚就穿上"
+      },
+      {
+        "at": -98,
+        "type": "text",
+        "historical": true,
+        "person": "mom",
+        "value": "阳台那盆花开了",
+        "stamp": "周四 18:47"
+      },
+      {
+        "at": 1.32,
+        "person": "mom",
+        "value": "越越，钱转给你了",
+        "type": "text",
+        "stamp": "21:34"
+      },
+      {
+        "at": 1.56,
+        "person": "mom",
+        "value": "1200是住宿费，剩下的留着吃饭",
+        "type": "text"
+      },
+      {
+        "at": 8.97,
+        "person": "self",
+        "value": "知道啦，明早就交",
+        "type": "text"
+      },
+      {
+        "at": 11.46,
+        "person": "self",
+        "value": "rose-cat",
+        "type": "sticker"
+      },
+      {
+        "at": 211.94,
+        "person": "mom",
+        "value": "是不是已经睡了",
+        "type": "text",
+        "stamp": "22:28"
+      },
+      {
+        "at": 253.8,
+        "person": "mom",
+        "value": "早上交完住宿费发我一声",
+        "type": "text",
+        "stamp": "01:16"
+      }
+    ],
+    "dorm": [
+      {
+        "at": -100,
+        "type": "text",
+        "historical": true,
+        "person": "yang",
+        "value": "谁在宿舍，帮我给窗台的绿萝浇点水",
+        "stamp": "20:06"
+      },
+      {
+        "at": -99,
+        "type": "text",
+        "historical": true,
+        "person": "xu",
+        "value": "浇了"
+      },
+      {
+        "at": -98,
+        "type": "text",
+        "historical": true,
+        "person": "he",
+        "value": "球我放门后了"
+      },
+      {
+        "at": 12.02,
+        "person": "he",
+        "value": "兄弟们，看我刚发的朋友圈",
+        "type": "text",
+        "stamp": "21:35"
+      },
+      {
+        "at": 15.03,
+        "person": "he",
+        "value": "有人在回线一晚上弄了1280",
+        "type": "text"
+      },
+      {
+        "at": 16.2,
+        "person": "xu",
+        "value": "那是个赌钱的App，你真信啊",
+        "type": "text"
+      },
+      {
+        "at": 17.65,
+        "person": "yang",
+        "value": "yellow-question",
+        "type": "sticker"
+      },
+      {
+        "at": 28.8,
+        "person": "self",
+        "value": "side-cat",
+        "type": "sticker"
+      },
+      {
+        "at": 114.38,
+        "person": "self",
+        "value": "前三把都输了",
+        "type": "text",
+        "stamp": "21:52"
+      },
+      {
+        "at": 120.02,
+        "person": "self",
+        "value": "第四把一下全回来了，还多十块",
+        "type": "text"
+      },
+      {
+        "at": 124.48,
+        "person": "self",
+        "value": "think",
+        "type": "sticker"
+      },
+      {
+        "at": 126.38,
+        "person": "he",
+        "value": "你真提现吗",
+        "type": "text"
+      },
+      {
+        "at": 128.85,
+        "person": "yang",
+        "value": "white-cat",
+        "type": "sticker"
+      },
+      {
+        "at": 131.56,
+        "person": "xu",
+        "value": "那要是第四把也输了呢",
+        "type": "text"
+      },
+      {
+        "at": 139.18,
+        "person": "self",
+        "value": "那就再翻一倍，总不能一直开小吧",
+        "type": "text"
+      },
+      {
+        "at": 189,
+        "person": "yang",
+        "value": "谁把宿舍灯关一下",
+        "type": "text",
+        "stamp": "22:16"
+      },
+      {
+        "at": 193.55,
+        "person": "yang",
+        "value": "mouse",
+        "type": "sticker"
+      },
+      {
+        "at": 195.29,
+        "person": "he",
+        "value": "bluebird",
+        "type": "sticker"
+      },
+      {
+        "at": 200.78,
+        "person": "self",
+        "value": "honest-dog",
+        "type": "sticker"
+      },
+      {
+        "at": 203.06,
+        "person": "xu",
+        "value": "关了啊 明天别起不来",
+        "type": "text"
+      }
+    ],
+    "he": [
+      {
+        "at": -100,
+        "type": "text",
+        "historical": true,
+        "person": "he",
+        "value": "我那球帮忙带回去没",
+        "stamp": "昨天 18:39"
+      },
+      {
+        "at": -99,
+        "type": "text",
+        "historical": true,
+        "person": "self",
+        "value": "你门后那个就是"
+      }
+    ],
+    "xu": [
+      {
+        "at": -100,
+        "type": "text",
+        "historical": true,
+        "person": "xu",
+        "value": "那张歌单我更新了",
+        "stamp": "昨天 21:04"
+      },
+      {
+        "at": -99,
+        "type": "text",
+        "historical": true,
+        "person": "self",
+        "value": "晚点路上听"
+      }
+    ],
+    "yang": [
+      {
+        "at": -100,
+        "type": "text",
+        "historical": true,
+        "person": "yang",
+        "value": "门后那个快递是你的",
+        "stamp": "昨天 18:12"
+      },
+      {
+        "at": -99,
+        "type": "text",
+        "historical": true,
+        "person": "self",
+        "value": "谢啦 下次我帮你取"
+      },
+      {
+        "at": 291.9,
+        "person": "self",
+        "value": "杨哥，你睡了吗，能借我500吗",
+        "type": "text",
+        "stamp": "03:31"
+      },
+      {
+        "at": 294.04,
+        "person": "yang",
+        "value": "yellow-question",
+        "type": "sticker"
+      },
+      {
+        "at": 298.07,
+        "person": "yang",
+        "value": "别告诉我你还在玩那个",
+        "type": "text"
+      },
+      {
+        "at": 309.03,
+        "person": "self",
+        "value": "有笔钱卡住了，明早就还你",
+        "type": "text"
+      },
+      {
+        "at": 311.12,
+        "person": "yang",
+        "value": "我八点要买车票 你别忘了",
+        "type": "text"
+      },
+      {
+        "at": 314,
+        "person": "yang",
+        "value": "500",
+        "type": "transfer"
+      }
+    ]
+  },
+  "feed": [
+    {
+      "person": "he",
+      "value": "今晚最后一个球",
+      "photo": "court.jpg",
+      "time": "1分钟前",
+      "likes": [
+        "许野",
+        "杨森",
+        "程楠",
+        "阿哲",
+        "周越",
+        "林菲",
+        "何佳",
+        "陈晗"
+      ],
+      "comments": [
+        {
+          "by": "杨森",
+          "text": "你五分钟前也是这么说的"
+        },
+        {
+          "by": "阿哲",
+          "text": "下次缺人叫我"
+        },
+        {
+          "by": "贺明",
+          "reply": "阿哲",
+          "text": "周六下午还打"
+        }
+      ]
+    },
+    {
+      "person": "xu",
+      "value": "这张还是得从 A 面开始听",
+      "photo": "feed-record.jpg",
+      "time": "4分钟前",
+      "compact": true,
+      "likes": [
+        "杨森",
+        "周越",
+        "何佳"
+      ],
+      "comments": [
+        {
+          "by": "杨森",
+          "text": "耳机借我一下"
+        },
+        {
+          "by": "许野",
+          "reply": "杨森",
+          "text": "在我桌上"
+        }
+      ]
+    },
+    {
+      "person": "he",
+      "value": "说是一顿饭的功夫",
+      "photo": "receipt-crop.png",
+      "time": "8分钟前",
+      "clue": true,
+      "likes": [
+        "杨森",
+        "何佳",
+        "程楠",
+        "陈晗",
+        "林菲",
+        "韩阳",
+        "阿哲",
+        "孟宇",
+        "徐晴"
+      ],
+      "comments": [
+        {
+          "by": "杨森",
+          "text": "这够我吃食堂一星期了"
+        },
+        {
+          "by": "何佳",
+          "text": "钱真进银行卡了？"
+        },
+        {
+          "by": "贺明",
+          "reply": "何佳",
+          "text": "群里转的，我没见流水"
+        },
+        {
+          "by": "许野",
+          "text": "图上有钱不等于能提现"
+        },
+        {
+          "by": "陈晗",
+          "text": "别拿饭钱试"
+        }
+      ]
+    },
+    {
+      "person": "mom",
+      "value": "阳台这盆终于开了",
+      "photo": "feed-flowers.jpg",
+      "time": "2小时前",
+      "compact": true,
+      "likes": [
+        "爸爸",
+        "周宁",
+        "周越",
+        "小姨"
+      ],
+      "comments": [
+        {
+          "by": "爸爸",
+          "text": "早上还没开，我浇水的时候就看了一眼"
+        },
+        {
+          "by": "妈妈",
+          "reply": "爸爸",
+          "text": "开了，你明天先别浇水了"
+        }
+      ]
+    },
+    {
+      "person": "mom",
+      "value": "老周散步带回来的橘子挺甜，下回给越越留两个",
+      "time": "3小时前",
+      "likes": [
+        "爸爸",
+        "周宁",
+        "小姨"
+      ],
+      "comments": [
+        {
+          "by": "爸爸",
+          "text": "给他留桌上了，袋子别拿错"
+        }
+      ]
+    },
+    {
+      "person": "yang",
+      "value": "橘子今晚来得比我还准时",
+      "time": "3小时前"
+    }
+  ],
+  "listHistory": [
+    {
+      "person": "dad",
+      "name": "爸爸",
+      "summary": "路上冷，外套穿上",
+      "time": "20:42"
+    },
+    {
+      "person": "class",
+      "name": "2024 级专业课（3班）",
+      "summary": "学习委员：周五上午教室换到 305",
+      "time": "20:19",
+      "unread": 3,
+      "members": [
+        "he",
+        "xu",
+        "zhe",
+        "self"
+      ]
+    },
+    {
+      "person": "yang",
+      "name": "杨森",
+      "summary": "门后那个快递是你的",
+      "time": "昨天"
+    },
+    {
+      "person": "ride",
+      "name": "周末骑行搭子",
+      "summary": "阿哲：周日走沿江那段吗",
+      "time": "昨天",
+      "unread": 2,
+      "members": [
+        "self",
+        "zhe",
+        "ning",
+        "yang"
+      ]
+    },
+    {
+      "person": "ning",
+      "name": "周宁",
+      "summary": "上次那家桂花拿铁还行",
+      "time": "昨天"
+    },
+    {
+      "person": "zhe",
+      "name": "阿哲",
+      "summary": "骑车拍的桥我发你了",
+      "time": "昨天"
+    },
+    {
+      "person": "library",
+      "name": "图书馆借阅",
+      "summary": "《看不见的城市》续借提醒",
+      "time": "周三",
+      "service": "library-big"
+    },
+    {
+      "person": "school",
+      "name": "学工平台",
+      "summary": "本学期住宿费缴费提醒",
+      "time": "周三"
+    },
+    {
+      "person": "station",
+      "name": "校园驿站",
+      "summary": "包裹已放到东门 1 号柜",
+      "time": "周三",
+      "service": "package-check"
+    },
+    {
+      "person": "files",
+      "name": "文件传输助手",
+      "summary": "[文件] 秋季课表.pdf",
+      "time": "周二",
+      "service": "folder-open"
+    },
+    {
+      "person": "news",
+      "name": "校园资讯",
+      "summary": "周末球馆开放时间",
+      "time": "周三"
+    }
+  ],
+  "stickers": {
+    "gasp": {
+      "file": "stickers/favorite-1.png",
+      "label": "当场张嘴"
+    },
+    "bread": {
+      "file": "stickers/episode-01/bread.jpg",
+      "label": "脑袋夹一下"
+    },
+    "toilet": {
+      "file": "stickers/episode-01/toilet.jpg",
+      "label": "我先撤了"
+    },
+    "rose-cat": {
+      "file": "stickers/episode-01-static/rose-cat.png",
+      "label": "举玫瑰的猫"
+    },
+    "yellow-belly": {
+      "file": "stickers/episode-01-static/yellow-belly.png",
+      "label": "抱着肚子的黄色角色"
+    },
+    "side-cat": {
+      "file": "stickers/episode-01-static/side-cat.png",
+      "label": "侧眼偷看的猫"
+    },
+    "think": {
+      "file": "stickers/episode-01-static/think.png",
+      "label": "指着太阳穴思考"
+    },
+    "white-cat": {
+      "file": "stickers/episode-01-static/white-cat.png",
+      "label": "张嘴惊呆的白猫"
+    },
+    "cow": {
+      "file": "stickers/episode-01-static/cow.png",
+      "label": "奶牛敬礼 收到"
+    },
+    "mouse": {
+      "file": "stickers/episode-01-static/mouse.png",
+      "label": "躺在粘鼠板上的小鼠"
+    },
+    "yellow-question": {
+      "file": "stickers/episode-01-static/yellow-question.png",
+      "label": "黄色角色 红色问号"
+    },
+    "pig": {
+      "file": "stickers/episode-01-static/pig.png",
+      "label": "猪猪侠得意斜眼"
+    },
+    "gray-shock": {
+      "file": "stickers/episode-01-static/gray-shock.png",
+      "label": "灰色圆脸惊呆流泪"
+    },
+    "bluebird": {
+      "file": "stickers/episode-01-static/bluebird.png",
+      "label": "开始摆烂鸟"
+    },
+    "honest-dog": {
+      "file": "stickers/episode-01-static/honest-dog.png",
+      "label": "已老实小狗"
+    },
+    "yellow-reach": {
+      "file": "stickers/episode-01-static/yellow-reach.png",
+      "label": "黄色角色伸出手"
+    }
+  },
+  "stickerShelves": {
+    "recent": [
+      "side-cat",
+      "rose-cat",
+      "pig",
+      "honest-dog",
+      "think",
+      "bluebird",
+      "gray-shock",
+      "mouse",
+      "cow",
+      "white-cat",
+      "yellow-reach",
+      "yellow-question"
+    ],
+    "favorites": [
+      "side-cat",
+      "pig",
+      "yellow-question",
+      "yellow-reach",
+      "bluebird",
+      "gray-shock",
+      "mouse",
+      "think",
+      "honest-dog",
+      "cow",
+      "white-cat",
+      "yellow-belly",
+      "rose-cat",
+      "bread",
+      "toilet",
+      "gasp"
+    ]
+  },
+  "ledger": [
+    {
+      "day": "11月12日",
+      "time": "21:34",
+      "who": "妈妈 · 转账收入",
+      "amount": 2400
+    },
+    {
+      "day": "11月12日",
+      "time": "21:46",
+      "who": "快捷支付",
+      "amount": -150
+    },
+    {
+      "day": "11月12日",
+      "time": "21:51",
+      "who": "转账收入",
+      "amount": 160
+    },
+    {
+      "day": "11月12日",
+      "time": "22:13",
+      "who": "快捷支付",
+      "amount": -490
+    },
+    {
+      "day": "11月12日",
+      "time": "23:11",
+      "who": "快捷支付",
+      "amount": -1880
+    },
+    {
+      "day": "11月13日",
+      "time": "03:34",
+      "who": "杨森 · 转账收入",
+      "amount": 500
+    },
+    {
+      "day": "11月13日",
+      "time": "03:35",
+      "who": "快捷支付",
+      "amount": -500
+    }
+  ],
+  "dormName": "126 宿舍"
+}

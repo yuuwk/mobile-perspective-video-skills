@@ -1,0 +1,25 @@
+# 私人实机参考图（用户手机截图 + 索引），不进 git
+phone-screen-story-video/assets/private-reference/
+
+# 私人表情（用户微信截图裁切的 13 张），不进 git
+# penguin.jpg 为 Pexels 公开照片，保留
+phone-screen-story-video/assets/media/private/stickers/bluebird.png
+phone-screen-story-video/assets/media/private/stickers/cow.png
+phone-screen-story-video/assets/media/private/stickers/gray-shock.png
+phone-screen-story-video/assets/media/private/stickers/honest-dog.png
+phone-screen-story-video/assets/media/private/stickers/mouse.png
+phone-screen-story-video/assets/media/private/stickers/pig.png
+phone-screen-story-video/assets/media/private/stickers/rose-cat.png
+phone-screen-story-video/assets/media/private/stickers/side-cat.png
+phone-screen-story-video/assets/media/private/stickers/think.png
+phone-screen-story-video/assets/media/private/stickers/white-cat.png
+phone-screen-story-video/assets/media/private/stickers/yellow-belly.png
+phone-screen-story-video/assets/media/private/stickers/yellow-question.png
+phone-screen-story-video/assets/media/private/stickers/yellow-reach.png
+
+# 渲染产物：成片随时可重新渲染，不进库
+phone-screen-story-video/assets/examples/*/没到账-*.mp4
+phone-screen-story-video/assets/examples/*/没到账-*.jpg
+
+# 本机进行中的项目，不进库
+projects/

@@ -1,0 +1,40 @@
+.bubble {
+  --bubble-surface: url("received-surface.png");
+  --bubble-tail: url("received-tail.png");
+  position: relative;
+  isolation: isolate;
+  border-radius: var(--bubble-radius, 17px);
+  background: var(--bubble-surface) center / 360% 360% no-repeat;
+}
+
+.out .bubble {
+  --bubble-surface: url("sent-surface.png");
+  --bubble-tail: url("sent-tail.png");
+}
+
+[data-appearance="dark"] .bubble {
+  --bubble-surface: url("received-surface-dark.png");
+  --bubble-tail: url("received-tail-dark.png");
+}
+
+[data-appearance="dark"] .out .bubble {
+  --bubble-surface: url("sent-surface-dark.png");
+  --bubble-tail: url("sent-tail-dark.png");
+}
+
+.bubble::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+  top: 36px;
+  left: -16px;
+  width: 20px;
+  height: 36px;
+  background: var(--bubble-tail) center / contain no-repeat;
+}
+
+.out .bubble::after {
+  left: auto;
+  right: -16px;
+}

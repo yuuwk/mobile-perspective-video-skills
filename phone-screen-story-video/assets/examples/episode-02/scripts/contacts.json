@@ -1,0 +1,37 @@
+{
+  "people": {
+    "anran": {"name":"安然","photo":"contacts/galaxy.jpg"},
+    "baolin": {"name":"鲍琳","photo":"feed-flowers.jpg"},
+    "chengnan": {"name":"程楠","photo":"contacts/track.jpg"},
+    "chenhan": {"name":"陈晗","photo":"contacts/dog.png"},
+    "dengxi": {"name":"邓溪","photo":"contacts/bread.jpg"},
+    "gao": {"name":"高原","photo":"court.jpg"},
+    "jiaqi": {"name":"顾佳琪","photo":"contacts/yining.jpg"},
+    "jiayi": {"name":"何佳","photo":"contacts/cat.png"},
+    "linfei": {"name":"林菲","photo":"contacts/sun.jpg"},
+    "liucu": {"name":"刘舟","photo":"contacts/liu.png"},
+    "luofan": {"name":"罗帆","photo":"feed-cover.jpg"},
+    "sunmu": {"name":"孙沐","photo":"contacts/lin.jpg"},
+    "tang": {"name":"唐糖","photo":"contacts/penguin.jpg"},
+    "wang": {"name":"王皓","photo":"wallpaper.jpg"},
+    "xixia": {"name":"夏夕","photo":"contacts/ali.jpg"},
+    "xulan": {"name":"徐岚","photo":"friend-avatar.jpg"},
+    "zhang": {"name":"张远","photo":"feed-record.jpg"},
+    "zhu": {"name":"祝欢","photo":"hotpot.jpg"}
+  },
+  "sections": [
+    {"label":"最近联系","ids":["mom","dad","yang","he","xu","zhe","ning","tutor"]},
+    {"label":"A","ids":["anran"]},
+    {"label":"B","ids":["baolin"]},
+    {"label":"C","ids":["chenhan","chengnan"]},
+    {"label":"D","ids":["dengxi"]},
+    {"label":"G","ids":["gao","jiaqi"]},
+    {"label":"H","ids":["jiayi"]},
+    {"label":"L","ids":["linfei","liucu","luofan"]},
+    {"label":"S","ids":["sunmu"]},
+    {"label":"T","ids":["tang"]},
+    {"label":"W","ids":["wang"]},
+    {"label":"X","ids":["xixia","xulan"]},
+    {"label":"Z","ids":["zhang","zhu"]}
+  ]
+}

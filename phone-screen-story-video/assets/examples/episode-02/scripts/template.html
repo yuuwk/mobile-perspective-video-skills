@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>没到账｜第二集</title>
+  <link rel="stylesheet" href="assets/ui/private/bubbles/bubble.css">
+  <link rel="stylesheet" href="assets/phone.css">
+  <script src="assets/gsap.min.js"></script>
+</head>
+<body>
+  <main id="phone-film" data-composition-id="phone-film" data-width="1080" data-height="1920" data-start="0" data-duration="%%DURATION%%" data-appearance="dark">
+    <div id="device">
+      <div id="scene"></div>
+      <div id="status-bar" aria-hidden="true">
+        <time id="clock"></time>
+        <div class="connections">
+          <img src="assets/ui/system/signal.png" class="signal" alt="">
+          <img src="assets/ui/system/wifi.png" class="wifi" alt="">
+          <span class="battery"><img src="assets/ui/system/battery-frame.png" alt=""></span>
+        </div>
+      </div>
+      <img id="island" src="assets/ui/native/island.png" alt="" aria-hidden="true">
+      <div id="music-island" data-layout-allow-overlap hidden></div>
+      <div id="banners" data-layout-allow-overlap></div>
+      <div id="capture-preview" aria-hidden="true" hidden></div>
+      <div id="touch" aria-hidden="true" hidden></div>
+      <img class="gesture" src="assets/ui/system/home-indicator.png" alt="">
+    </div>
+    <audio id="film-audio" class="clip" src="assets/sound.wav" data-start="0" data-duration="%%DURATION%%" data-track-index="1"></audio>
+  </main>
+  <script id="story" type="application/json">%%TIMELINE%%</script>
+  <script src="assets/photos/verify-motion/atlas.js"></script>
+  <script src="assets/screens.js"></script>
+  <script src="assets/playback.js"></script>
+</body>
+</html>
